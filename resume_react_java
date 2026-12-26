@@ -3,9 +3,7 @@
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
 \usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
@@ -23,8 +21,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-0.6in}
-\addtolength{\textheight}{1.2in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
 
 \urlstyle{same}
 \raggedbottom
@@ -33,8 +31,8 @@
 
 % Section formatting
 \titleformat{\section}{
-  \vspace{-6pt}\scshape\raggedright\large\bfseries
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-5pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
 \pdfgentounicode=1
 
@@ -48,10 +46,17 @@
     \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-6pt}
+    \end{tabular*}\vspace{-5pt}
 }
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.1in, label={}]}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.99\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small#2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.05in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
@@ -61,71 +66,89 @@
 %----------HEADING----------
 \begin{center}
     \textbf{\Huge \scshape Khyati Dixit} \\ \vspace{2pt}
-    \small \textbf{Senior Full-Stack Developer | React.js, Next.js, Java & Spring Boot} \\ \vspace{2pt}
-    \small Pune, India 411014 $|$ +91 7000475010 $|$ 
-    \href{mailto:khyatidxt@gmail.com}{\underline{khyatidxt@gmail.com}} $|$ 
-    \href{https://www.linkedin.com/in/khyati-dixit-607b28199}{\underline{linkedin.com/in/khyati-dixit-607b28199}}
+    \small \textbf{Senior Full-Stack Engineer \,$|$\, React $\cdot$ Next.js $\cdot$ Java (Spring Boot) $\cdot$ AI} \\ \vspace{2pt}
+    \small Pune, India \,$|$\,
+    \href{https://github.com/yourhandle}{\underline{github.com/yourhandle}} \,$|$\,
+    \href{https://portflio-blue-zeta.vercel.app}{\underline{portflio-blue-zeta.vercel.app}} \\ \vspace{1pt}
+    \href{mailto:khyatidxt@gmail.com}{\underline{khyatidxt@gmail.com}} \,$|$\,
+    \href{https://www.linkedin.com/in/khyati-dixit-607b28199}{\underline{linkedin.com/in/khyati-dixit-607b28199}} \,$|$\,
+    +91 7000475010
 \end{center}
 
 %-----------SUMMARY-----------
-\section{Professional Summary}
-\small{Senior Full-Stack Developer with 6+ years of experience building scalable, enterprise-grade web applications using \textbf{React.js, Next.js, TypeScript, Java, and Spring Boot}. Strong expertise in component architecture, Redux state management, RESTful API integration, unit testing, CI/CD pipelines, and cloud deployments (AWS/Azure). Experienced in the travel and hospitality domain, leading environment migrations, release management, and cross-functional Agile teams.}
+\section{Summary}
+\small{Senior Full-Stack Engineer (6+ yrs) who turns complex enterprise workflows into fast, scalable web apps across \textbf{React, Next.js, and Java/Spring Boot}. Builder of local AI agents on weekends; winner of the Google Cloud Agentic AI Day Hackathon.}
 
-%-----------SKILLS-----------
-\section{Technical Skills}
-\begin{itemize}[leftmargin=0.1in, label={}]
-  \small{\item{
-    \textbf{Frontend}{: React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, SCSS, Redux / Redux Toolkit} \\
-    \textbf{Backend \& APIs}{: Java, Spring Boot, RESTful APIs, Microservices, GraphQL, Redis} \\
-    \textbf{Cloud, DevOps \& Security}{: AWS (S3), Microsoft Azure, CI/CD Pipelines, Spinnaker, Snyk, Sonar, Git} \\
-    \textbf{Engineering Practices}{: Unit Testing, Release Management, Environment Migration, Agile/Scrum}
-  }}
-\end{itemize}
+%-----------TECHNICAL STACK-----------
+\section{Technical Stack}
+\small{
+\begin{tabular}{@{}p{0.13\textwidth} p{0.85\textwidth}@{}}
+  \textbf{Frontend}   & : React.js, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Tailwind CSS, HTML5/SCSS \\
+  \textbf{Backend}    & : Java (17/21), Spring Boot, Spring Security, Spring Data JPA/Hibernate, Microservices, REST APIs, GraphQL, .NET, Node.js \\
+  \textbf{Data \& Msg}& : PostgreSQL, MySQL, Redis, Apache Kafka \\
+  \textbf{Cloud/Ops}  & : AWS (S3), Azure, Docker, Maven/Gradle, Spinnaker, Sonar, Snyk, Git, CI/CD, JUnit/Mockito, Agile \\
+  \textbf{AI / Lab}   & : Python, LangChain, LangGraph, Gemini, Vertex AI, Agentic SDK \\
+\end{tabular}
+}
 
 %-----------EXPERIENCE-----------
-\section{Professional Experience}
+\section{Experience}
 \resumeSubHeadingListStart
 
   \resumeSubheading
-    {Cybage Software}{Apr 2024 -- Present}
-    {Senior Software Developer}{Pune, India}
+    {Senior Software Engineer}{Apr 2024 -- Present}
+    {Cybage Software Pvt. Ltd. \,$|$\, Pune, India}{}
     \resumeItemListStart
-      \resumeItem{\textbf{Chase -- Travel \& Hospitality (Airroom / CCAM Migration):} Engineered and migrated the Corporate Client Account Management dashboard from FROSCH to the Chase Atlas environment using \textbf{Next.js, Java, Spring Boot, and AWS}.}
-      \resumeItem{Built and maintained responsive frontend features and integrated backend \textbf{RESTful APIs}, improving overall application performance by \textbf{30\%} through targeted optimization techniques.}
-      \resumeItem{Set up and migrated CI/CD switch pipelines during the environment migration, and managed formal release documentation and cross-team deployment activities.}
-      \resumeItem{Led delivery of high-quality software solutions on schedule and mentored junior developers within an Agile team.}
+      \resumeItem{Migrated \textbf{CCAM / Aircom} dashboard from FROSCH to Chase Atlas using \textbf{Next.js, Java/Spring Boot, and AWS}---improving scalability and reliability for enterprise travel clients.}
+      \resumeItem{Built core modules for \textbf{PINPOINT} (traveler-tracking \& emergency safety platform) with \textbf{Next.js, Redis, GraphQL, .NET, and Azure}; added Jira auto-trigger CI/CD pipelines.}
+      \resumeItem{Improved application performance by \textbf{30\%} through targeted optimization, managed formal release activities, and mentored junior engineers.}
     \resumeItemListEnd
 
   \resumeSubheading
-    {Publicis Groupe}{Jul 2023 -- Jan 2024}
-    {Front End Developer}{Remote}
+    {Front End Developer}{Jul 2023 -- Jan 2024}
+    {Publicis Groupe \,$|$\, Remote}{}
     \resumeItemListStart
-      \resumeItem{Designed, coded, tested, and debugged frontend features for educational institutions and online classroom management platforms using React.js and modern JavaScript.}
-      \resumeItem{Analyzed competing platforms for content, layout, and UX workflows to drive design and usability improvements.}
+      \resumeItem{Designed, coded, tested, and debugged responsive frontend features for educational institutions and online classroom management platforms in an Agile team.}
+      \resumeItem{Analyzed competing platforms for layout, content, and UX workflows to drive usability improvements.}
     \resumeItemListEnd
 
   \resumeSubheading
-    {Value Coders}{Feb 2020 -- Jun 2023}
-    {Software Developer}{Gurgaon, India}
+    {Software Developer}{Feb 2020 -- Jun 2023}
+    {Value Coders \,$|$\, Gurgaon, India}{}
     \resumeItemListStart
-      \resumeItem{Built responsive user interfaces and web applications across internal and external client projects, including B2B supply chain workflows (order history and reorder modules).}
-      \resumeItem{Translated client business requirements into technical designs, component architectures, and integrated API solutions with strong attention to code quality.}
+      \resumeItem{Engineered order history \& reorder workflows for \textbf{Redington Group} (B2B supply chain) using \textbf{Next.js, Redux Toolkit}, and responsive REST API integrations.}
+      \resumeItem{Translated client business requirements into technical designs, component architectures, and clean web applications across internal and external projects.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
-%-----------EDUCATION-----------
-\section{Education}
+%-----------PROJECTS & HACKATHONS-----------
+\section{Projects \& Hackathons}
 \resumeSubHeadingListStart
-  \resumeSubheading
-    {Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)}{2016 -- 2020}
-    {Bachelor of Engineering in Information Technology}{Bhopal, India}
+
+  \resumeProjectHeading
+    {\textbf{Living Pulse of Bengaluru} \,$|$\, \emph{Winner -- Google Cloud Agentic AI Day Hackathon}}{2025}
+    \resumeItemListStart
+      \resumeItem{Built a real-time agentic AI web app in 30 hours using \textbf{Gemini \& Vertex AI} with team AAI Creators.}
+      \resumeItem{Deployed live on Vercel; code open-sourced on GitHub.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{Local Voice-Interactive AI Assistant} \,$|$\, \emph{Python $\cdot$ LangChain $\cdot$ LangGraph}}{2026}
+    \resumeItemListStart
+      \resumeItem{Building a privacy-first, offline voice assistant running locally on macOS for proactive reminders and wake-up alerts---zero cloud recording.}
+    \resumeItemListEnd
+
 \resumeSubHeadingListEnd
 
-%-----------ACHIEVEMENTS-----------
-\section{Achievements}
-\begin{itemize}[leftmargin=0.18in]
-  \resumeItem{\textbf{Winner, Google Cloud Agentic AI Day Hackathon 2025} -- Built and shipped an AI-driven application with team AAI Creators.}
-\end{itemize}
+%-----------EDUCATION & EXTRAS-----------
+\section{Education \& Extras}
+\small{
+\begin{tabular*}{0.99\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{B.E. in Information Technology} & RGPV, Bhopal \,$|$\, 2016 -- 2020 \\
+\end{tabular*}
+\vspace{2pt}
+\textbf{Beyond code:} Weekend AI tinkerer $\cdot$ Houseplant keeper $\cdot$ Hackathon competitor
+}
 
 \end{document}
