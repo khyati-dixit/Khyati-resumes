@@ -1,0 +1,131 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.1in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Khyati Dixit} \\ \vspace{2pt}
+    \small \textbf{Senior Full-Stack Developer | React.js, Next.js, Node.js & TypeScript} \\ \vspace{2pt}
+    \small Pune, India 411014 $|$ +91 7000475010 $|$ 
+    \href{mailto:khyatidxt@gmail.com}{\underline{khyatidxt@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/khyati-dixit-607b28199}{\underline{linkedin.com/in/khyati-dixit-607b28199}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{Senior Full-Stack Developer with 6+ years of experience building scalable, high-performance web applications using \textbf{React.js, Next.js, Node.js, TypeScript, and modern JavaScript (ES6+)}. Strong expertise in MERN stack workflows, Redux Toolkit, GraphQL, Redis, RESTful API design, CI/CD pipelines, and security integration. Proven track record in travel/hospitality and B2B supply chain platforms, delivering resilient releases and mentoring developers in Agile environments.}
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \small{\item{
+    \textbf{Frontend}{: React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, SCSS, Redux / Redux Toolkit} \\
+    \textbf{Backend \& Databases}{: Node.js, RESTful APIs, GraphQL, MongoDB, Redis, Java / Spring Boot (familiar)} \\
+    \textbf{Cloud, DevOps \& Security}{: AWS (S3), Microsoft Azure, CI/CD Pipelines, Spinnaker, Snyk, Sonar, Git} \\
+    \textbf{Engineering Practices}{: Unit Testing, Release Management, Environment Migration, Agile/Scrum}
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Cybage Software}{Apr 2024 -- Present}
+    {Senior Software Developer}{Pune, India}
+    \resumeItemListStart
+      \resumeItem{\textbf{Chase -- Travel \& Hospitality (Airroom \& PINPOINT):} Developed and maintained scalable full-stack web features using \textbf{Next.js, Node.js, Redis, GraphQL, and TypeScript} within the Chase ecosystem.}
+      \resumeItem{Improved application performance by \textbf{30\%} through targeted frontend and API optimization techniques, reducing load times and improving UX responsiveness.}
+      \resumeItem{Set up and migrated CI/CD switch pipelines during a major environment migration, while managing release documentation and formal cross-team deployments.}
+      \resumeItem{Led delivery of high-quality software solutions on schedule and mentored junior engineers in modern React/Next.js best practices.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Publicis Groupe}{Jul 2023 -- Jan 2024}
+    {Front End Developer}{Remote}
+    \resumeItemListStart
+      \resumeItem{Designed, coded, tested, and debugged interactive frontend modules for educational institutions and online classroom management platforms using React.js and JavaScript.}
+      \resumeItem{Analyzed competing platforms for content, look, and feel to guide UX and responsive design improvements.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Value Coders}{Feb 2020 -- Jun 2023}
+    {Software Developer}{Gurgaon, India}
+    \resumeItemListStart
+      \resumeItem{\textbf{Redington Group (B2B Supply Chain):} Built responsive order history and item reorder workflows with API integration using \textbf{Next.js, Redux Toolkit, and HTML/SCSS}.}
+      \resumeItem{Translated client requirements into scalable UI architectures and system designs across internal and external web applications.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)}{2016 -- 2020}
+    {Bachelor of Engineering in Information Technology}{Bhopal, India}
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+\begin{itemize}[leftmargin=0.18in]
+  \resumeItem{\textbf{Winner, Google Cloud Agentic AI Day Hackathon 2025} -- Built and shipped an AI-driven application with team AAI Creators.}
+\end{itemize}
+
+\end{document}
